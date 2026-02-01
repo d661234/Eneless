@@ -1,0 +1,35 @@
+colors = ['red','green','blue','yellow','black']
+countries=['zimbabwe','rwanda','tanzania','namibia','botswana']
+population=[15000000,25000000,30000000,40000000,50000000,] 
+
+# array_test= [
+#     ['vacuum cleaner','mop','broom',['dustpan','brush']]
+#     [1200,300,150,[50,10]]
+#     [True, True, False,[True,True]]
+# ]
+# for item in array_test[0][3][0]:
+#     print(item)
+    
+
+country_data_dicts =[{'name':'Afghanistan', 'color': 'Red', 'population': 38928346},{'name':'Zimbabwe', 'color': 'Blue', 'population': 6589346}, {'name':'Rwanda', 'color': 'Yellow', 'population': 56928346}, {'name':'Tanzania', 'color': 'Red', 'population': 49928346}]
+
+
+
+
+# read population of the second country
+
+ #loop through all names and populations and add them inside a new array called name_population
+
+name_population = []
+
+for country in country_data_dicts:
+    name_population.append(( country ["name"], country ["population"]))
+print(name_population)
+
+
+           
+          
+
+
+
+
